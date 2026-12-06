@@ -312,3 +312,4 @@ const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, 'entry.png'), png);
 console.log(`entry.png ${png.length} bytes ${W}x${H}`);
+// Small habits, kept daily, finish the work quietly.
